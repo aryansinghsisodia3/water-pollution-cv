@@ -1,0 +1,9 @@
+# ByteTrack settings for floating debris: small objects, moving camera, frames often skipped
+# (every N-th frame), so association is looser than the Ultralytics defaults.
+tracker_type: bytetrack
+track_high_thresh: 0.3
+track_low_thresh: 0.1
+new_track_thresh: 0.3
+track_buffer: 60
+match_thresh: 0.9
+fuse_score: True

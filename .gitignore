@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+data/raw/
+data/debris_tudgv/
+data/processed/
+runs/
+yolo11n.pt

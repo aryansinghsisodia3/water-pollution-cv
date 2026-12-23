@@ -1,0 +1,54 @@
+# iOS-style theme. Native widgets, charts and dataframes take their colours from here and follow the
+# system appearance (light / dark); ui/ios_theme.py adds the layout and component styling on top.
+[theme]
+font = "-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'SF Pro Display', 'Helvetica Neue', sans-serif"
+headingFont = "-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', sans-serif"
+headingFontWeights = [700, 650, 600, 600, 600, 600]
+baseRadius = "10px"
+buttonRadius = "full"
+showWidgetBorder = false
+showSidebarBorder = false
+
+[theme.light]
+primaryColor = "#007AFF"
+backgroundColor = "#F2F2F7"
+secondaryBackgroundColor = "#E5E5EA"
+textColor = "#000000"
+borderColor = "#D1D1D6"
+dataframeBorderColor = "#E5E5EA"
+dataframeHeaderBackgroundColor = "#F9F9FB"
+blueColor = "#007AFF"
+greenColor = "#34C759"
+redColor = "#FF3B30"
+orangeColor = "#FF9500"
+violetColor = "#AF52DE"
+grayColor = "#8E8E93"
+
+[theme.light.sidebar]
+backgroundColor = "#F2F2F7"
+secondaryBackgroundColor = "#E5E5EA"
+
+[theme.dark]
+primaryColor = "#0A84FF"
+backgroundColor = "#000000"
+secondaryBackgroundColor = "#2C2C2E"
+textColor = "#FFFFFF"
+borderColor = "#38383A"
+dataframeBorderColor = "#38383A"
+dataframeHeaderBackgroundColor = "#2C2C2E"
+blueColor = "#0A84FF"
+greenColor = "#30D158"
+redColor = "#FF453A"
+orangeColor = "#FF9F0A"
+violetColor = "#BF5AF2"
+grayColor = "#8E8E93"
+
+[theme.dark.sidebar]
+backgroundColor = "#000000"
+secondaryBackgroundColor = "#2C2C2E"
+
+[client]
+toolbarMode = "minimal"
+
+[browser]
+gatherUsageStats = false

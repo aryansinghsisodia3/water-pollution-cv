@@ -1,0 +1,6 @@
+path: /Users/aryansinghsisodia/water-pollution-cv/data/debris
+train: images/train
+val: images/val
+test: images/test
+names:
+  0: debris
